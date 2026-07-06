@@ -1,0 +1,13 @@
+{
+  "name": "seedorf-kamau-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "npx http-server -c-1",
+    "test:contact": "node tests/run-contact-tests.js"
+  },
+  "dependencies": {
+    "@sendgrid/mail": "^7.9.0",
+    "@supabase/supabase-js": "^2.9.0"
+  }
+}

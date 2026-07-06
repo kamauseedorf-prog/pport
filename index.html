@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Seedorf Kamau — Software Engineer & Cybersecurity Specialist</title>
+  <meta name="description" content="Seedorf Kamau — Software Engineer, Cybersecurity Professional, Full-Stack Developer, UI/UX Designer, IT Specialist." />
+  <link rel="preload" href="/src/styles.css" as="style">
+  <link rel="stylesheet" href="/src/styles.css">
+  <link rel="icon" href="/assets/logo.svg">
+  <meta name="theme-color" content="#0f172a">
+</head>
+<body>
+  <div class="bg-visual" aria-hidden="true"></div>
+  <header class="nav">
+    <a class="brand" href="#hero">
+      <img src="/assets/logo.svg" alt="Seedorf Kamau logo" class="logo">
+      <span>Seedorf Kamau</span>
+    </a>
+    <nav class="nav-links" id="primary-nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button id="theme-toggle" aria-label="Toggle theme">🌗</button>
+      <button id="menu-toggle" class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+    </nav>
+    <div id="mobile-nav" class="mobile-nav" hidden>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <a href="#" id="close-mobile">Close</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-inner">
+        <h1>Seedorf Kamau</h1>
+        <p class="lead">Software Engineer • Cybersecurity Professional • Full-Stack Developer • UI/UX Designer • IT Specialist</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">View Work</a>
+          <a class="btn ghost" href="#contact">Get In Touch</a>
+        </div>
+      </div>
+      <div class="hero-card" data-tilt>
+        <div class="card-content">
+          <h3>Current Focus</h3>
+          <p>Secure systems, delightful user experiences, and scalable web platforms.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container grid about-grid">
+        <div class="card glass">
+          <h2>About</h2>
+          <p>I design and build secure, elegant applications. I blend backend scaling, frontend polish, and security-first practices to deliver products users trust and enjoy.</p>
+        </div>
+        <div class="card glass">
+          <h2>Experience</h2>
+          <ul>
+            <li>Full-Stack Development (React, Node, Python)</li>
+            <li>Cloud & Infrastructure (AWS, Docker, IaC)</li>
+            <li>Cybersecurity & Risk Management</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2 class="section-title">Skills</h2>
+      <div class="container skills-grid">
+        <div class="skill">Web Development</div>
+        <div class="skill">Cybersecurity</div>
+        <div class="skill">System Design</div>
+        <div class="skill">UI/UX Design</div>
+        <div class="skill">DevOps</div>
+        <div class="skill">Data Structures</div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2 class="section-title">Selected Projects</h2>
+      <div class="container projects-grid">
+        <article class="project card" tabindex="0">
+          <img data-src="/assets/project-1.svg" alt="Project 1" class="proj-img lazy">
+          <div class="proj-body">
+            <h3>SecureFlow</h3>
+            <p>End-to-end encrypted collaboration platform with real-time alerts and audit trails.</p>
+            <a class="link" href="#">Case study →</a>
+          </div>
+        </article>
+
+        <article class="project card" tabindex="0">
+          <img data-src="/assets/project-2.svg" alt="Project 2" class="proj-img lazy">
+          <div class="proj-body">
+            <h3>Atlas UI Kit</h3>
+            <p>Design system and component library focused on accessibility and performance.</p>
+            <a class="link" href="#">Explore →</a>
+          </div>
+        </article>
+
+        <article class="project card" tabindex="0">
+          <img data-src="/assets/project-3.svg" alt="Project 3" class="proj-img lazy">
+          <div class="proj-body">
+            <h3>OpsInsight</h3>
+            <p>Monitoring and anomaly detection pipeline with alerting and dashboards.</p>
+            <a class="link" href="#">Read →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="card glass">
+          <h2>Contact</h2>
+          <p>Open to collaboration, consulting, and new opportunities.</p>
+          <form id="contact-form">
+            <input type="text" name="hp" aria-hidden="true" tabindex="-1" style="position:absolute;left:-9999px;opacity:0;" />
+            <label>
+              <span>Name</span>
+              <input name="name" required>
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" required>
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="4" required></textarea>
+            </label>
+            <div class="form-actions">
+              <button class="btn primary" type="submit">Send</button>
+            </div>
+          </form>
+        </div>
+        <div class="card glass">
+          <h2>Quick Links</h2>
+          <ul>
+            <li><a href="#">Resume (PDF)</a></li>
+            <li><a href="#">LinkedIn</a></li>
+            <li><a href="#">GitHub</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <small>© <span id="year"></span> Seedorf Kamau — Built with care.</small>
+  </footer>
+
+  <script src="/src/script.js" defer></script>
+</body>
+</html>
